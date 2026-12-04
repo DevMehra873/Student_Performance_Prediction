@@ -1,0 +1,4 @@
+Model,CV Accuracy,Test Accuracy,Precision,Recall,F1-Score
+Logistic Regression,0.9941,0.9964,0.9964,0.9964,0.9964
+Decision Tree,1.0,1.0,1.0,1.0,1.0
+Random Forest,1.0,1.0,1.0,1.0,1.0
